@@ -1,0 +1,84 @@
+:root {
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 50%;
+}
+
+[data-theme="light"] {
+
+  /* Primary colors */
+  --primary-color: #3b6ea8;
+  --primary-hover-color: #eaf1f8;
+  --primary-active-color: #a4c7fc;
+
+  /* Background */
+  --background-color: #f1f3f6;
+  --source-text-background-color: #ffffff;
+  --placeholder-color: #718096;
+
+  /* Text and surfaces */
+  --textarea-text-color: #263445;
+  --border-color: #dce2e9;
+  --white-color: #ffffff;
+  --muted-color: #718096;
+
+  /* Danger colors */
+  --danger-color: #dc3545;
+  --danger-hover-color: #bb2d3b;
+  --danger-active-color: #a52834;
+  --danger-background-color: #fef0ef;
+  --danger-text-color: #a83f3f;
+
+  /* Warning colors */
+  --warning-color: #ffc107;
+  --warning-hover-color: #e0a800;
+  --warning-active-color: #c69500;
+  --warning-background-color: #fff3cd;
+  --warning-text-color: #856404;
+}
+
+[data-theme="dark"] {
+
+  /* Primary colors */
+  --primary-color: #8ab4e8;
+  --primary-hover-color: #263b52;
+  --primary-active-color: #3b5f85;
+
+  /* Background */
+  --background-color: #171d26;
+  --source-text-background-color: #35465b;
+  --placeholder-color: #a0adbd;
+
+  /* Text and surfaces */
+  --textarea-text-color: #e4eaf2;
+  --border-color: #354252;
+  --muted-color: #a0adbd;
+
+  /* Danger colors */
+  --danger-color: #f06b78;
+  --danger-hover-color: #d94d5b;
+  --danger-active-color: #bd3947;
+  --danger-background-color: #482a31;
+  --danger-text-color: #ffb4bc;
+
+  /* Warning colors */
+  --warning-color: #ffd166;
+  --warning-hover-color: #e6b94f;
+  --warning-active-color: #c99d36;
+  --warning-background-color: #4a3b1f;
+  --warning-text-color: #ffe8a1;
+}

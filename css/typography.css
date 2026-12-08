@@ -1,0 +1,115 @@
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: var(--font-weight-regular);
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: var(--font-weight-bold);
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+h3 {
+  font-size: 1.125rem;
+  font-weight: var(--font-weight-medium);
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.navbar-title {
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.copyright {
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-bold);
+}
+
+button,
+select,
+label {
+  font-weight: var(--font-weight-medium);
+}
+
+#swap-lang,
+#clear-text {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+#toggle-history {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.delete-history-item,
+#close-history {
+  font-size: 1.375rem;
+  line-height: 1;
+}
+
+.error-message,
+.warning-message {
+  font-size: 0.8125rem;
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+}
+
+.translation-error {
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-medium);
+}
+
+#translation-error::before {
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.lang-select select {
+  text-align: center;
+  text-align-last: center;
+}
+
+.lang-select.invalid::before,
+.lang-select.warning::before {
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.history-original,
+.history-translation {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.history-item h3 {
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.history-header h2 {
+  line-height: 1;
+}
+
+#clear-history {
+  text-align: center;
+}
+
+.textarea-footer p {
+  line-height: 1;
+}
+
+footer {
+  text-align: center;
+}
