@@ -162,8 +162,7 @@ Local translation requires browser support for the Chrome Translator API and ava
 ## Author 
 
 
-
-### Barash Seitoglu | Barış Seyitoğlu | Баръш Сеитоглу
+### Barash Seitoglu | Barış Seyitoğlu | Баръш Сеитоглу 
 
 
 This project was developed as part of my Front-End Development learning journey.
