@@ -418,10 +418,12 @@ async function translateText(text, sourceLang, targetLang, signal, requestId) {
         translations.push(chunk);
         continue;
       }
-
-      const email = "b.seitoglu@gmail.com";
-      const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=${sourceLang}|${targetLang}&de=${encodeURIComponent(email)}`;
-
+      
+      const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=${sourceLang}|${targetLang}`;
+      
+    /*  const email = "your_main@gmail.com";
+      const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=${sourceLang}|${targetLang}&de=${encodeURIComponent(email)}`; */
+      
       const response = await fetch(url, {
         signal: signal,
       });

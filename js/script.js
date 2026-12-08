@@ -232,6 +232,8 @@ historyToggle.addEventListener("click", () => {
   historyPanel.hidden = !historyPanel.hidden;
 
   historyToggle.setAttribute("aria-expanded", !historyPanel.hidden);
+
+  autoResize();
 });
 
 historyClose.addEventListener("click", () => {
