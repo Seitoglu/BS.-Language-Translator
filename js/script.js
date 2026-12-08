@@ -124,6 +124,10 @@ function restoreHistoryItem(item) {
   checkLanguages(targetLang);
 
   hideTranslationError();
+  if (window.matchMedia("(max-width: 576px)").matches) {
+    historyPanel.hidden = true;
+    historyToggle.setAttribute("aria-expanded", "false");
+  }
   updateCounter();
   autoResize();
 }

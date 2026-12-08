@@ -96,7 +96,8 @@ select {
 
 .lang-select select.invalid-selection option,
 .lang-select select.warning-selection option {
-  color: var(--text-color);
+  color: var(--textarea-text-color);
+  background-color: var(--source-text-background-color);
 }
 
 .lang-select.invalid select {
@@ -137,6 +138,10 @@ select {
 
 .textarea-wrapper textarea {
   border-radius: 0.625rem;
+}
+
+textarea {
+  caret-color: var(--primary-color);
 }
 
 textarea::placeholder {
