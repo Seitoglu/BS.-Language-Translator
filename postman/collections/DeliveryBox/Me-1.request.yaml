@@ -1,0 +1,10 @@
+$kind: http-request
+name: Me
+description: ""
+url: http://localhost:8080/user/me
+method: PUT
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_10bj}}"
+order: 1575

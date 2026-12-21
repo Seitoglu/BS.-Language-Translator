@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: http://192.168.0.5:8080/shipments/1
+method: GET
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0ubd}}"
+order: 2925

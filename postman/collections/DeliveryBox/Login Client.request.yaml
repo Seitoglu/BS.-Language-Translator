@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://192.168.0.3:8080/user/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"client@deliverybox.com\",\r
+
+    \  \"password\": \"Client123!\"\r
+
+    }"
+order: 3456

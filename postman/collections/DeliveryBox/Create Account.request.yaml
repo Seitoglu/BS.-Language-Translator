@@ -1,0 +1,26 @@
+$kind: http-request
+description: ""
+url: http://192.168.0.5:8080/account/save
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"client@deliverybox.com\",\r
+
+    \    \"password\": \"Client123!\",\r
+
+    \    \"fullName\": \"Client Test\",\r
+
+    \    \"address\": \"Dobrich\",\r
+
+    \    \"phoneNumber\": \"0888999777\",\r
+
+    \    \"type\": 3\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0bxn}}"
+order: 7000

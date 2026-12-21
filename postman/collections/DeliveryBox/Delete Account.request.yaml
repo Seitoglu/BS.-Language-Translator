@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://192.168.0.5:8080/account/2
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0oqo}}"
+order: 8000

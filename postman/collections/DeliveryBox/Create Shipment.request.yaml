@@ -1,0 +1,74 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/shipments
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"fullNameReceiver\": \"Admin Test\",\r
+
+    \    \"phoneNumberReceiver\": \"+359888123456\",\r
+
+    \    \"emailReceiver\": \"ivan@example.com\",\r
+
+    \    \"countryReceiver\": \"Bulgaria\",\r
+
+    \    \"cityReceiver\": \"Sofia\",\r
+
+    \    \"addressReceiver\": \"бул. Витоша 15\",\r
+
+    \r
+
+    \"fullNameSender\": \"Fake Sender\",\r
+
+    \"phoneNumberSender\": \"0000000000\",\r
+
+    \"emailSender\": \"fake@example.com\",\r
+
+    \    \"countrySender\": \"Bulgaria\",\r
+
+    \    \"citySender\": \"Varna\",\r
+
+    \    \"addressSender\": \"ул. Примерна 10\",\r
+
+    \r
+
+    \    \"type\": \"PACKAGE\",\r
+
+    \    \"partsCount\": 1,\r
+
+    \    \"weight\": 2.5,\r
+
+    \    \"length\": 30.0,\r
+
+    \    \"width\": 20.0,\r
+
+    \    \"height\": 15.0,\r
+
+    \    \"description\": \"Test shipment\",\r
+
+    \r
+
+    \    \"cost\": 5.00,\r
+
+    \    \"price\": 10.00,\r
+
+    \    \"courierPrice\": 4.00,\r
+
+    \r
+
+    \    \"paymentMethod\": \"CASH\",\r
+
+    \    \"inspection\": \"DA\",\r
+
+    \    \"testing\": \"NE\",\r
+
+    \    \"choice\": \"STANDARD\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1ci0}}"
+order: 7944
